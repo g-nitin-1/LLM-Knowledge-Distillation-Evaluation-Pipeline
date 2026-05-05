@@ -1,0 +1,56 @@
+ENGLISH ACCURACY: 66.75
+HINDI ACCURACY: 48.62
+BENGALI ACCURACY: 53.06
+KANNADA ACCURACY: 43.44
+TAMIL ACCURACY: 45.54
+
+Inference evaluation report
+base_model: Qwen/Qwen2.5-1.5B-Instruct
+adapter_path: final_student/qwen/adapter
+test_data: data/dataset.jsonl
+total_rows: 1000
+labeled_rows: 1000
+parsed_rows: 992
+unparseable_rows: 8
+accuracy: 55.80
+parse_rate: 99.20
+
+By language:
+  Bengali: accuracy=53.06 correct=78 labeled=147 total=147
+  English: accuracy=66.75 correct=275 labeled=412 total=412
+  Hindi: accuracy=48.62 correct=106 labeled=218 total=218
+  Kannada: accuracy=43.44 correct=53 labeled=122 total=122
+  Tamil: accuracy=45.54 correct=46 labeled=101 total=101
+macro_language_accuracy: 51.48
+
+Top subjects by count:
+  ori_mmlu-professional_law: accuracy=44.44 correct=36 labeled=81 total=81
+  stemez-Biology: accuracy=80.49 correct=33 labeled=41 total=41
+  stemez-Chemistry: accuracy=82.93 correct=34 labeled=41 total=41
+  stemez-Business: accuracy=59.46 correct=22 labeled=37 total=37
+  stemez-Economics: accuracy=64.86 correct=24 labeled=37 total=37
+  ori_mmlu-professional_psychology: accuracy=38.24 correct=13 labeled=34 total=34
+  stemez-Physics: accuracy=64.29 correct=18 labeled=28 total=28
+  stemez-Psychology: accuracy=82.14 correct=23 labeled=28 total=28
+  theoremQA-Math: accuracy=71.43 correct=20 labeled=28 total=28
+  ori_mmlu-high_school_mathematics: accuracy=57.69 correct=15 labeled=26 total=26
+  stemez-PhysicalChemistry: accuracy=69.23 correct=18 labeled=26 total=26
+  ori_mmlu-moral_disputes: accuracy=39.13 correct=9 labeled=23 total=23
+  ori_mmlu-professional_accounting: accuracy=40.00 correct=8 labeled=20 total=20
+  ori_mmlu-professional_medicine: accuracy=50.00 correct=10 labeled=20 total=20
+  stemez-Thermodynamics: accuracy=73.68 correct=14 labeled=19 total=19
+  stemez-TransportPhenomena: accuracy=42.11 correct=8 labeled=19 total=19
+  ori_mmlu-high_school_macroeconomics: accuracy=44.44 correct=8 labeled=18 total=18
+  ori_mmlu-high_school_psychology: accuracy=50.00 correct=8 labeled=16 total=16
+  ori_mmlu-high_school_statistics: accuracy=56.25 correct=9 labeled=16 total=16
+  stemez-ElectronicCommunications: accuracy=56.25 correct=9 labeled=16 total=16
+  ori_mmlu-high_school_chemistry: accuracy=40.00 correct=6 labeled=15 total=15
+  ori_mmlu-miscellaneous: accuracy=40.00 correct=6 labeled=15 total=15
+  ori_mmlu-conceptual_physics: accuracy=28.57 correct=4 labeled=14 total=14
+  ori_mmlu-elementary_mathematics: accuracy=53.85 correct=7 labeled=13 total=13
+  ori_mmlu-high_school_microeconomics: accuracy=76.92 correct=10 labeled=13 total=13
+  ori_mmlu-high_school_physics: accuracy=58.33 correct=7 labeled=12 total=12
+  ori_mmlu-philosophy: accuracy=33.33 correct=4 labeled=12 total=12
+  ori_mmlu-formal_logic: accuracy=36.36 correct=4 labeled=11 total=11
+  ori_mmlu-high_school_computer_science: accuracy=45.45 correct=5 labeled=11 total=11
+  ori_mmlu-high_school_biology: accuracy=70.00 correct=7 labeled=10 total=10
