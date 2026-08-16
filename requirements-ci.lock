@@ -1,0 +1,4 @@
+# CPU-only checks do not install model runtimes or download weights.
+pytest==9.0.2
+ruff==0.15.4
+tqdm==4.67.1

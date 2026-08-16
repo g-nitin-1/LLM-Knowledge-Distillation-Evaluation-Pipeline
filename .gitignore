@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+
+models/
+final_student/
+data/train.jsonl
+outputs/train.jsonl
+outputs/part_a_rejected.jsonl

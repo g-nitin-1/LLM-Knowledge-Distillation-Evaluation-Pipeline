@@ -1,0 +1,10 @@
+# Tested top-level runtime versions. Transitive CUDA packages are selected by
+# the PyTorch/vLLM wheels for the target platform.
+accelerate==1.12.0
+bitsandbytes==0.48.1
+datasets==4.8.4
+peft==0.18.1
+torch==2.10.0
+tqdm==4.67.1
+transformers==4.57.0
+vllm==0.19.1
